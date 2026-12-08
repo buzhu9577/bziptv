@@ -1,15 +1,15 @@
 ﻿频道,分组,分辨率,编码,测速Mbps,各次采样Mbps,TTFBms,采样KB,等级,连通延迟ms,类型,备注,地址
-河北卫视,地方卫视,2160P,h264,20.42,20.5/20.4,714,4096,S,1656,hls,,https://event.pull.hebtv.com/live/live101.m3u8
-湖南卫视,地方卫视,2160P,hevc,17.02,17.0/17.5,257,1077,S,1108,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视,地方卫视,2160P,hevc,15.6,15.6/15.9,252,1077,S,754,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-浙江卫视,地方卫视,1080P,h264,19.87,23.4/19.9,296,2661,S,683,hls,,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-内蒙古卫视,地方卫视,1080P,h264,12.49,12.5/13.7,595,2314,S,2605,hls,,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-新疆卫视,地方卫视,1080P,h264,9.72,9.7/10.5,1054,4096,A,1006,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-新疆卫视,地方卫视,1080P,h264,9.79,10.5/9.8,1106,4096,A,1697,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-浙江卫视,地方卫视,1080P,h264,6.94,7.8/6.9,1139,1991,A,1302,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-浙江卫视,地方卫视,1080P,h264,6.47,6.5/7.8,940,1991,A,1317,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-西藏卫视,地方卫视,1080P,h264,4.54,5.1/4.5,1078,942,B,1904,hls,,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
-东方卫视,地方卫视,1080P,h264,7.45,8.1/7.5,792,1438,A,99218,hls,,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-东方卫视,地方卫视,1080P,h264,5.52,5.5/5.9,1081,1438,B,99520,hls,,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-东方卫视,地方卫视,1080P,h264,5.72,6.0/5.7,846,1135,B,99634,hls,,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-CCTV-13 新闻,央视,1080P,h264,7.14,9.6/7.1,723,2230,A,1812,hls,,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+湖南卫视,地方卫视,2160P,hevc,21.26,31.6/21.3,355,1066,S,1727,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视,地方卫视,2160P,hevc,26.67,36.9/26.7,272,1066,S,2772,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+浙江卫视,地方卫视,1080P,h264,30.53,33.8/30.5,158,2871,S,1416,hls,,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+河北卫视,地方卫视,2160P,h264,12.4,14.8/12.4,957,3120,S,4341,hls,,https://event.pull.hebtv.com/live/live101.m3u8
+新疆卫视,地方卫视,1080P,h264,9.6,9.6/9.7,1157,4096,A,2101,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+新疆卫视,地方卫视,1080P,h264,8.83,8.8/9.2,1256,4096,A,1239,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视,地方卫视,1080P,h264,8.49,9.0/8.5,951,1991,A,1182,hls,,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+内蒙古卫视,地方卫视,1080P,h264,8.33,8.3/8.8,1101,2033,A,2188,hls,,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+浙江卫视,地方卫视,1080P,h264,7.43,7.4/8.2,1166,1991,A,1311,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+西藏卫视,地方卫视,1080P,h264,8.91,8.9/9.2,2136,2465,A,3090,hls,,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+东方卫视,地方卫视,1080P,h264,5.71,5.7/7.6,1241,1684,B,1249,hls,,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东南卫视,地方卫视,1080P,h264,5.78,6.0/5.8,812,1313,B,5694,hls,,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+东方卫视,地方卫视,1080P,h264,4.11,4.1/4.1,1455,1534,B,3447,hls,,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+CCTV-13 新闻,央视,1080P,h264,10.21,10.2/10.6,771,2230,S,1641,hls,,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
