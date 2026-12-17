@@ -1,14 +1,15 @@
 ﻿频道,分组,分辨率,编码,测速Mbps,各次采样Mbps,TTFBms,采样KB,等级,连通延迟ms,类型,备注,地址
-湖南卫视,地方卫视,2160P,hevc,16.15,16.3/16.1,246,1081,S,1768,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视,地方卫视,2160P,hevc,15.58,17.9/15.6,248,1081,S,1863,hls,,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-河北卫视,地方卫视,2160P,h264,14.48,16.1/14.5,1006,3497,S,1700,hls,,https://event.pull.hebtv.com/live/live101.m3u8
-吉林卫视,地方卫视,1080P,h264,8.51,8.5/11.2,959,4096,A,925,hls,,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-新疆卫视,地方卫视,1080P,h264,8.86,11.2/8.9,1630,4096,A,998,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-内蒙古卫视,地方卫视,1080P,h264,8.21,8.2/12.7,892,2105,A,1769,hls,,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-浙江卫视,地方卫视,1080P,h264,7.17,7.8/7.2,706,1991,A,863,hls,,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-浙江卫视,地方卫视,1080P,h264,6.92,6.9/8.1,934,1991,A,1289,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-新疆卫视,地方卫视,1080P,h264,8.21,10.9/8.2,1984,4096,A,948,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-浙江卫视,地方卫视,1080P,h264,6.23,6.6/6.2,928,1991,A,1303,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-西藏卫视,地方卫视,1080P,h264,6.93,6.9/7.2,2527,2368,A,3755,hls,,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-西藏卫视,地方卫视,1080P,h264,4.2,4.2/5.9,941,912,B,1963,hls,,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
-CCTV-13 新闻,央视,1080P,h264,8.53,8.5/9.4,719,2230,A,1782,hls,,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+浙江卫视,地方卫视,1080P,h264,48.12,48.1/145.9,335,3239,S,718,hls,波动大,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+江西卫视,地方卫视,1080P,h264,13.09,13.1/14.1,739,3822,S,739,hls,,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+吉林卫视,地方卫视,1080P,h264,13.1,13.1/13.6,830,4096,S,793,hls,,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+西藏卫视,地方卫视,1080P,h264,13.34,13.3/13.6,2362,4096,S,3535,hls,,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+广东卫视,地方卫视,1080P,h264,10.12,10.1/11.6,947,4096,S,989,hls,,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+新疆卫视,地方卫视,1080P,h264,9.37,9.4/10.5,1138,4096,A,1144,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+新疆卫视,地方卫视,1080P,h264,9.33,9.3/9.7,1139,4096,A,1062,hls,,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视,地方卫视,1080P,h264,8.39,8.4/8.5,1055,1991,A,1863,hls,,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+浙江卫视,地方卫视,1080P,h264,7.98,8.0/9.7,934,1991,A,1009,hls,,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+内蒙古卫视,地方卫视,1080P,h264,8.95,12.1/8.9,1652,2935,A,2460,hls,,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+东方卫视,地方卫视,1080P,h264,5.34,7.6/5.3,910,1102,B,1303,hls,,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视,地方卫视,1080P,h264,5.63,9.1/5.6,854,1102,B,1008,hls,,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视,地方卫视,1080P,h264,5.55,5.5/6.3,872,1135,B,1277,hls,,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+CCTV-13 新闻,央视,1080P,h264,9.69,10.0/9.7,852,2230,A,1409,hls,,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
